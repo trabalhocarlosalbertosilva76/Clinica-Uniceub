@@ -1,0 +1,148 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #dbd5d5;
+}
+
+/* Centraliza as seções e dá um espaçamento interno */
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+/* Estilo para os títulos */
+h1, h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.container-servicos {
+    display: flex; /* Coloca os elementos lado a lado */
+    justify-content: space-between; /* Espaçamento igual entre elas */
+    gap: 20px; /* Espaço entre as imagens */
+    flex-wrap: wrap; /* Faz com que quebrem para a linha de baixo se a tela for muito pequena */
+}
+.container-servicos img {
+    width: 30%; /* Cada imagem ocupa 30% da largura do contêiner */
+    height: 250px; /* Altura fixa para todas ficarem iguais */
+    object-fit: cover; /* Recorta a imagem mantendo a proporção (não estica) */
+    border-radius: 8px; /* Cantos arredondados para um visual profissional */
+    border: 2px solid #ddd; /* Moldura para destaque */
+}
+.container-servicos img {
+    /* ... (mantenha as propriedades anteriores que definimos) ... */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Suaviza a animação */
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+.container-servicos img:hover {
+    transform: scale(1.05); /* Aumenta levemente a imagem (5%) */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Adiciona uma sombra suave */
+}
+
+.container-equipe img:hover {
+    transform: scale(1.05); /* Aumenta levemente a imagem (5%) */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Adiciona uma sombra suave */
+}
+
+/* Remove qualquer comportamento estranho de links em imagens */
+.container-servicos a {
+    display: block; /* Garante que o link ocupe o espaço da imagem */
+    width: 30%;     /* Mantém a largura que definimos antes */
+    transition: transform 0.3s ease;
+}
+
+/* Aplicamos o efeito de hover no link, assim a imagem toda responde ao passar o mouse */
+.container-servicos a:hover {
+    transform: scale(1.05);
+}
+
+/* Garantia de que as imagens se ajustem corretamente dentro dos links */
+.container-servicos img {
+    width: 100%;    /* A imagem preenche o link */
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block; /* Remove espaços extras abaixo da imagem */
+}
+
+/* Organizaçao da equipe */
+.container-equipe {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebrar a linha em telas menores */
+    justify-content: center; /* Centraliza se não preencher tudo */
+    gap: 30px; /* Espaço entre os cartões */
+}
+
+.membro-equipe {
+    width: calc(33.33% - 40px); /* Divide o espaço total para 6 itens */
+    text-align: center;
+    padding: 20px;
+}
+
+.membro-equipe img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* Container que centraliza o formulário na página */
+.secao-contato {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Organiza os campos um embaixo do outro */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaço entre cada campo */
+}
+
+/* Estilo padronizado para todos os inputs e select */
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+/* Feedback visual ao clicar no campo */
+input:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* Botão de envio elegante */
+button {
+    padding: 12px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #34495e;
+}
